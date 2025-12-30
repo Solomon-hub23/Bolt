@@ -1,0 +1,235 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-shadow: 0;
+}
+
+.longbar{
+width: 100%;
+display: flex;
+justify-content: space-between;
+margin-top: 10px;
+align-items: center;
+
+}
+.logo{
+    margin-left: 9vw;
+}
+.nav{
+    position: relative;
+    width:50vw;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    
+    
+}
+.nav ul{
+    display: flex;
+    gap: 35px; 
+    margin-left: 5vw;  
+    
+}
+.nav ul li{
+
+text-decoration: none;
+list-style-type: none;
+display: flex;
+margin: auto;
+
+}
+.nav ul li .en{
+    color: rgb(0, 0, 0);
+    font-weight: 600;
+    padding: 5px;
+
+}
+.support{
+    color: black;
+    font-weight: 600;
+}
+.Register{
+    color: rgb(255, 255, 255);
+    border: 2px solid black;
+    background-color: black;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 3px;
+    margin: auto;
+}
+.nav ul li a{
+    text-decoration: none;
+}
+    
+
+.m1{
+    width: 100%;
+    text-align: center;
+    margin-top: 25vh;
+     
+}
+.m1 h1{
+
+    color: #2F313F;
+    font-size: 4rem;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.input{
+    position: relative;
+    font-size: 2vw;
+    padding: 20px;
+    margin-left: 20px;
+    
+}
+.input input{
+    padding-left: 45px;
+    
+}
+
+.input  i{
+    position: absolute;
+    margin: 10px;
+    
+}
+
+.input #in{
+    width: 780px;
+    height: 45px;
+    border: none;
+    background-color: #f5f6f7;
+}
+.containers{
+    align-items: center;
+    left: 50%;
+    margin-top: 25px;
+    width: 90%;
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 110px;
+    gap: 20px;
+    align-content:baseline;
+
+    
+}
+
+.cont1, .cont2, .cont3, .cont4, .cont5, .cont6, .cont7, .cont8{
+    width: 368px;
+    height: 186px;
+    border-radius: 16px;
+    background-color:#f5f6f7;
+    
+
+}
+@media(max-width:600px) {
+    .nav ul li:nth-child(3){
+      display: none ;
+    }
+    .nav ul li:nth-child(2){
+        display: none;
+    }
+    .nav ul{
+        display: flex;
+        gap: 10px;
+        margin-right: -90px;
+        
+    }
+    .m1 h1{
+        font-size: 2.5rem;
+    }
+    .input{
+        width: 200px;
+        width: 90%;
+        margin: auto;
+        
+        
+    }
+    .input #in{
+        width: 390px;
+        margin-left: 5px;
+        font-size: larger;
+    }
+    .input #in:focus{
+        border: none;
+        outline: none;
+    }
+    .input i{
+        
+        font-size: 20px;
+        margin-left: 20px; 
+        margin-top: 15px;
+    }
+    .containers{
+        position: relative;
+        left: -17%;
+        display: flex;
+        gap: 10px;
+        height: 120vh;
+    }   
+    .cont1, .cont2, .cont3, .cont4, .cont5, .cont6, .cont7, .cont8{
+        width: 200px;
+        border-radius: 0px;
+    
+    }
+    .cont1 h2, .cont2 h2, .cont3 h2, .cont4 h2, .cont5 h2, .cont6 h2, .cont7 h2{
+        font-size: 1.3rem;
+    
+    }
+}
+.con1, h2{
+   font-size: 1.6rem;
+   margin: 15px 15px;
+   font-weight: 600;
+   color: #2F313F;
+}
+.earn{
+    text-align: center;
+    font-size: 2.5rem;
+    padding-top: 30px;
+    font-weight: 400;
+}
+.buttons{
+    justify-content: center;
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+.buttons button{
+    font-size: 17px;
+    padding: 5px;
+    border-radius: 15px;
+    border: 1px solid rgb(212, 203, 203);
+
+}
+button a{
+    text-decoration: none;
+    color: black;
+    
+}
+.article{
+    margin-top: 30px;
+    width: 100%;
+    height: 85vh;
+    display: flex;
+    gap: 150px;
+}
+.img-art{
+    border-radius: 15px;
+    width: 535px;
+    height: 425px;
+    margin-left: 8%;
+    overflow: hidden;
+}
+.img-art img{
+    height: 550px;
+    margin-top: -67px;
+}
+.drive h1{
+border: 1px solid blue;
+font-size: 34px;
+margin-top: -15px;
+padding-bottom: 10px;
+}
+
